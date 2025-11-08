@@ -1,0 +1,36 @@
+nvim-treesitter
+tokyonight.nvim
+battery.nvim
+bufferline.nvim
+everforest-nvim
+flash. nvim
+lazy. nvim
+LazyVim
+lualine.nvim
+mini.ai
+mini.icons
+mini.pairs
+noice.nvim
+nui.nvim
+nvim-treesitter-textobjects
+nvim-web-devicons
+plenary.nvim
+smear-cursor.nvim
+snacks.nvim
+trouble.nvim
+ts-comments.nvim
+which-key.nvim
+catppuccin
+code_runner.nvim
+conform.nvim
+CopilotChat.nvim
+gitsigns.nvim
+grug-far.nvim
+lazydev.nvim
+mason-lspconfig.nvim
+mason.nvim
+nvim-lint
+nvim-lspconfig
+nvim-ts-autotag
+persistence.nvim
+todo-comments.nvim
